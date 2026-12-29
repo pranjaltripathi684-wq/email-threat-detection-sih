@@ -101,10 +101,10 @@ python -m pytest tests/ -v
 
 ## 📚 Academic Documentation Directory
 
-Detailed architectural and forensic specifications are available in the [`docs/`](file:///c:/Users/kavyy/Downloads/Email%20threat/docs) folder:
-- [System Architecture & Data Flow](file:///c:/Users/kavyy/Downloads/Email%20threat/docs/ARCHITECTURE.md)
-- [Entity-Relationship Diagram & Database Schemas](file:///c:/Users/kavyy/Downloads/Email%20threat/docs/ER_DIAGRAM.md)
-- [REST API Specification](file:///c:/Users/kavyy/Downloads/Email%20threat/docs/API_SPEC.md)
-- [Security & Privacy Controls](file:///c:/Users/kavyy/Downloads/Email%20threat/docs/SECURITY_PRIVACY.md)
-- [Attribution Limitations & Legal Disclaimers](file:///c:/Users/kavyy/Downloads/Email%20threat/docs/LIMITATIONS_DISCLAIMER.md)
-- [Demonstration Script for Scenarios A–E](file:///c:/Users/kavyy/Downloads/Email%20threat/docs/DEMONSTRATION_GUIDE.md)
+Detailed architectural and forensic specifications are available in the [`docs/`](docs) folder:
+- [System Architecture & Data Flow](docs/ARCHITECTURE.md)
+- [Entity-Relationship Diagram & Database Schemas](docs/ER_DIAGRAM.md)
+- [REST API Specification](docs/API_SPEC.md)
+- [Security & Privacy Controls](docs/SECURITY_PRIVACY.md)
+- [Attribution Limitations & Legal Disclaimers](docs/LIMITATIONS_DISCLAIMER.md)
+- [Demonstration Script for Scenarios A–E](docs/DEMONSTRATION_GUIDE.md)
